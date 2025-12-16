@@ -1,0 +1,5 @@
+"""
+Requirements file for xoroshiro128++ reverser project.
+"""
+
+z3-solver>=4.12.1.0
